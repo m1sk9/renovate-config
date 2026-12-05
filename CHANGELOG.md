@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/m1sk9/renovate-config/compare/renovate-config-v2.0.0...renovate-config-v2.1.0) (2026-12-05)
+
+
+### Features
+
+* hold back updates until they are 7 days old ([#463](https://github.com/m1sk9/renovate-config/issues/463)) ([3fa231f](https://github.com/m1sk9/renovate-config/commit/3fa231f6b523929d5d9707d8fe8a955c9434ffcb))
+
 ## [2.0.0](https://github.com/m1sk9/renovate-config/compare/renovate-config-v1.0.1...renovate-config-v2.0.0) (2026-01-30)
 
 

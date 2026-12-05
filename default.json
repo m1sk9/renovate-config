@@ -4,6 +4,7 @@
   "extends": [
     "github>m1sk9/renovate-config//config/base",
     "github>m1sk9/renovate-config//config/customManagers",
+    "github>m1sk9/renovate-config//config/minimumReleaseAge",
     "config:recommended",
     ":disableRateLimiting"
   ]

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Hold back updates until the release is 7 days old",
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict",
+  "vulnerabilityAlerts": {
+    "minimumReleaseAge": null
+  },
+  "packageRules": [
+    {
+      "description": "Renovate cannot judge release age for these, and with the default timestamp-required behaviour they would never be raised",
+      "matchUpdateTypes": [
+        "pin",
+        "pinDigest",
+        "digest",
+        "replacement",
+        "lockFileMaintenance",
+        "bump",
+        "lockfileUpdate",
+        "rollback"
+      ],
+      "minimumReleaseAge": null
+    }
+  ]
+}

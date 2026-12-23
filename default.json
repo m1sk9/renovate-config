@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "timezone": "Asia/Tokyo",
+  "reviewers": ["m1sk9"],
   "extends": [
     "github>m1sk9/renovate-config//config/base",
     "github>m1sk9/renovate-config//config/customManagers",

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0](https://github.com/m1sk9/renovate-config/compare/renovate-config-v2.1.0...renovate-config-v2.2.0) (2026-12-23)
+
+
+### Features
+
+* request review from m1sk9 on Renovate pull requests ([#470](https://github.com/m1sk9/renovate-config/issues/470)) ([ea0b557](https://github.com/m1sk9/renovate-config/commit/ea0b557d7546bcfc4b8e2107a714b10062f92bc6))
+
 ## [2.1.0](https://github.com/m1sk9/renovate-config/compare/renovate-config-v2.0.0...renovate-config-v2.1.0) (2026-12-05)
 
 
